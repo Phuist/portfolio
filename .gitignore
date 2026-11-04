@@ -24,3 +24,9 @@ dist-ssr
 *.sw?
 
 /docs/
+
+# Skill AI Agent
+/.agents
+/.claude
+/agent
+skills-lock.json
