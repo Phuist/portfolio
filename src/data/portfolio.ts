@@ -96,5 +96,25 @@ export const portfolioData: PortfolioData = {
       githubUrl: "https://github.com/Phuist/blog-app",
       demoUrl: "https://blog-app-frontend-woad.vercel.app/",
     },
+    {
+      id: "proj-3",
+      title: "Cove Realtime Chatapp",
+      description:
+        "Real-time web app for direct and group messaging, file sharing, and voice/video calls.",
+      image: "/images/proj3-cove-realtime-chatapp.png",
+      techStack: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Redis",
+        "Socket.IO",
+        "WebRTC",
+        "Docker Compose",
+      ],
+      githubUrl: "https://github.com/Phuist/cove-realtime-chatapp",
+      demoUrl: "https://cove-realtime-chatapp-frontend.vercel.app/",
+    },
   ],
 };

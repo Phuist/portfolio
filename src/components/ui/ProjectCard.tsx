@@ -32,18 +32,18 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
 
         {/* Project Screenshot */}
-        <div className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-100 border-b border-zinc-200/80">
+        <div className="aspect-video w-full bg-zinc-100 border-b border-zinc-200/80">
           <img
             src={project.image}
             alt={project.title}
-            className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+            className="block h-full w-full object-contain"
           />
         </div>
 
         {/* Project Details */}
         <div className="p-6">
           <div className="flex items-center justify-between gap-4 mb-2.5">
-            <h3 className="text-xl font-bold tracking-tight text-zinc-900">
+            <h3 className="text-xl font-bold tracking-tight text-zinc-900 motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out motion-safe:group-hover:translate-x-1">
               {project.title}
             </h3>
 
@@ -76,7 +76,7 @@ export function ProjectCard({ project }: { project: Project }) {
             </div>
           </div>
 
-          <p className="text-zinc-600 text-sm leading-relaxed mb-5 font-normal">
+          <p className="text-zinc-600 text-sm leading-relaxed mb-5 font-normal motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out motion-safe:group-hover:translate-x-1">
             {project.description}
           </p>
 
